@@ -1,0 +1,24 @@
+{
+  "name": "scan",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@dsnp/parquetjs": "^1.8.7",
+    "@shazow/whatsabi": "^0.25.0",
+    "@subsquid/evm-abi": "^0.3.1",
+    "@subsquid/evm-codec": "^0.3.0",
+    "@subsquid/pipes": "file:../pipes-sdk/packages/subsquid-pipes",
+    "ethers": "^6.16.0",
+    "js-sha3": "^0.9.3",
+    "lz4js": "^0.2.0",
+    "parquets": "^0.10.10",
+    "rlp": "^3.0.0",
+    "web3": "^4.16.0"
+  }
+}
