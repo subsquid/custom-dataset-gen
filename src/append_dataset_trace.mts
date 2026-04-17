@@ -425,7 +425,8 @@ function loadSeenContracts(cutoff: number): Set<string> {
       try {
         const metadata = JSON.parse(line);
         if (metadata.address && metadata.number < cutoff) {
-          seenContracts.add(metadata.address.toLowerCase());
+          const addr = metadata.address.toLowerCase();
+          seenContracts.add(addr.startsWith('0x') ? addr : '0x' + addr);
         }
       } catch (e) {
         // Skip invalid JSON lines
